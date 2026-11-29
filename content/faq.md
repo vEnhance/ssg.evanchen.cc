@@ -23,6 +23,10 @@ The changes are:
   Cloudflare Pages, when it asks if you want a custom domain, but I'm not 100% sure.
   Anyway, orange cloud is fine; no need to switch to gray cloud.
 
+With Cloudflare Pages, you can also require
+[authorization to see certain pages](https://developers.cloudflare.com/workers/configuration/cloudflare-access/),
+or [basic HTTP authentication](https://developers.cloudflare.com/workers/examples/basic-auth/).
+
 ### §Q.2. What motivated this tutorial?
 
 I had the idea in [post #364 on my microblog](https://wall.evanchen.cc/364/),
