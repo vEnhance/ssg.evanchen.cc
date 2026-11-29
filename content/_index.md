@@ -31,7 +31,7 @@ You can also watch a partial speedrun at
 
 - [anserena.com](https://anserena.com), academic page ([source code](https://github.com/anser0/anser-site))
 - [blog.anserena.com](https://blog.anserena.com), blog ([source code](https://github.com/anser0/blog.anserena.com))
-- [cathiexu.com](https://cathiexu.com), personal site
+- [cathiexu.com](https://cathiexu.com), personal site ([source code](https://github.com/cathiejx/cathiexu.com/))
 - [ssg.evanchen.cc](/), this website ([source code][repo])
 - [wall.evanchen.cc](https://wall.evanchen.cc), Evan's microblog ([source code](https://github.com/vEnhance/wall.evanchen.cc))
 
