@@ -23,7 +23,7 @@ Okay, so Git has a bit of a reputation,
   - `git diff` shows changes not yet staged;
   - `git diff --staged` to see changes staged but not yet committed.
 
-For the rest of the tutorial,
+For the rest of the guide,
 **I'll actually include the Git commands too,
 so you can see this happening in practice**.
 
@@ -34,7 +34,7 @@ For commit messages, a lot of people (including me) use
 which prefaces each commit message with `fix:` (bugfix) or `feat:` (new feature)
 or another word (like `root`, `refactor`, …)
 to indicate what "kind" of commit it is.
-We'll follow that for this tutorial.
+We'll follow that for this guide.
 
 There are two ways to specify commit messages:
 
@@ -47,7 +47,7 @@ There are two ways to specify commit messages:
 $ git commit -m "feat: enable sharks with lasers on their heads"
 ```
 
-For the tutorial, I'll use the second form to make the steps easier to follow,
+For the guide, I'll use the second form to make the steps easier to follow,
 but in real life (and on video) I usually use Vim to write the commit message.
 
 ### §4.C. Writing .gitignore

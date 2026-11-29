@@ -26,7 +26,7 @@ The trend seems to be to move towards [Codeberg](https://codeberg.org/).
 Register an account on <https://github.com> if you haven't already,
 and then set up a new repository.
 You can name the repository as you see fit.
-For this tutorial to work, you should make it a **public repository**,
+For this guide to work, you should make it a **public repository**,
 since GitHub Pages (at the time of writing) is only free there.
 (If you want to use a private repository, see [FAQ §Q.1](@/faq.md).)
 
@@ -105,7 +105,7 @@ branch 'main' set up to track 'origin/main'.
 ```
 
 (A word of warning: once you `git push` work — at least to the `main` branch,
-but we only have the `main` branch in this tutorial —
+but we only have the `main` branch in this guide —
 the usual best practice is to consider it _set in stone_.
 Treat pushed commits as permanently published
 and don't rewrite them with `git commit --amend`, `git rebase -i`, etc.)

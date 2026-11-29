@@ -1,5 +1,5 @@
 +++
-title = "SSG Guide"
+title = "ssg.evanchen.cc"
 sort_by = "weight"
 +++
 

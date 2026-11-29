@@ -101,7 +101,7 @@ Examples of systems along these lines are
 
 ### Upgrading your tools
 
-We used the most primitive tools in this tutorial,
+We used the most primitive tools in this guide,
 but here are some things that more experienced users might consider an upgrade.
 
 - Bash is the most basic shell,

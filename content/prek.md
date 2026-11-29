@@ -16,7 +16,7 @@ People are often unaware that they have dangling spaces at the end of the lines.
 But _I_ can see them, and like `.DS_Store`, this annoys the heck out of me.
 You will look less noob-ish if you never let trailing whitespace into your work.
 
-For this tutorial,
+For this guide,
 we'll use the [prek framework](https://prek.j178.dev/),
 which manages pre-commit hooks in an organized fashion.
 

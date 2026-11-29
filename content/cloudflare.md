@@ -16,7 +16,7 @@ My recommended vendor for that is Cloudflare, which does so at-cost.
 You should register an account at <https://cloudflare.com>
 and then follow the obvious instructions to purchase a domain.
 
-Unlike all the other parts of this tutorial (which used free technology),
+Unlike all the other parts of this guide (which used free technology),
 you do have to actually pay money here; there is no way around this.
 There is some good news and bad news.
 
@@ -42,7 +42,7 @@ out there that you can register for these days:
 - And then there's `.lol`, `.meme`, `.wtf` too now, apparently.
   Don't ask me why.
 
-In this tutorial we'll assume you purchased `example.com`.
+In this guide we'll assume you purchased `example.com`.
 
 ### §C.2. Pick the apex or subdomain, once and for all
 

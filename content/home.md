@@ -6,7 +6,7 @@ weight = 20
 ## No place like ~
 
 You should start by making sure you have a terminal working and can install packages!
-This tutorial will be written assuming you are either using
+This guide will be written assuming you are either using
 
 - [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/setup/environment) (abbr. WSL).
   If you are a Windows user, you should set that up now: `wsl --install`.
@@ -36,7 +36,7 @@ If you want a quick refresher or cheat sheet:
 - Remember the tilde `~` is an abbreviation for `/home/yourusername/`,
   your home folder. (Might be `/Users/yourusername` on macOS.)
 
-(In this tutorial, the prompt on the command line is just `$`.
+(In this guide, the prompt on the command line is just `$`.
 The default prompt on your computer might be a little more informative,
 e.g. always printing the name of the folder in front of `$`,
 so you don't have to keep issuing `pwd`.
@@ -44,9 +44,9 @@ And some systems `%` instead of `$`.)
 
 ### §2.A. Package manager
 
-To work through this tutorial, you'll need to be able to install things.
+To work through this guide, you'll need to be able to install things.
 If you are using any of WSL, macOS, or Ubuntu,
-the recommendation for this tutorial is [Homebrew](https://brew.sh/),
+the recommendation for this guide is [Homebrew](https://brew.sh/),
 and we'll assume that going forward.
 You can check the homepage for installation details,
 but the following should work in many places:
@@ -96,7 +96,7 @@ may just print empty output rather than an error message.
 If you're installing with Homebrew, those paths will likely be different.)
 
 All of these commands happen to support `--version`.
-I think most of this tutorial will work for any non-ancient versions,
+I think most of this guide will work for any non-ancient versions,
 but for posterity, here are the versions I have now:
 
 ```console

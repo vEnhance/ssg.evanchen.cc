@@ -178,7 +178,7 @@ Here's a picture on my computer:
 
 ![Vim, with the `retrobox` theme and `lightline` installed](/screenshots/vimrc.webp)
 
-Throughout this tutorial we will suggest a couple more plugins
+Throughout this guide we will suggest a couple more plugins
 you could install:
 [vim-gitgutter](@/styling.md) in §6 and [ALE](@/linters.md) in §L.
 Since you're already in this directory,

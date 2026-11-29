@@ -265,7 +265,7 @@ There are two things Tera is doing here:
   then we can `for`-loop over pages, outputting the link and the title.
 
 The templating language is pretty powerful.
-I won't dig into it during this tutorial,
+I won't dig into it during this guide,
 just using a few snippets I need.
 
 With this layout, designing `index.html` and `page.html` is easy:

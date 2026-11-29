@@ -49,7 +49,7 @@ In addition, it has three stylesheets for visual effects:
   Stylistic tweaks to make the inline code blocks look nicer.
 
 - [`sass/images.scss`](sass/images.scss) (~10 lines of code):
-  Styles the screenshots shown in the tutorial.
+  Styles the screenshots shown in the guide.
 
 This code is intentionally really heavily commented so that beginners can read it.
 (If I was writing for myself, I wouldn't bother with most of the comments.)

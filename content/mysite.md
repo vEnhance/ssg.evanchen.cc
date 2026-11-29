@@ -30,7 +30,7 @@ where you only type the first few letters of a file or folder.
 (If you're using a more sophisticated shell like `zsh` or `fish`,
 the autocompletion can do even more than this.)
 
-**For the rest of the tutorial,
+**For the rest of the guide,
 please ensure you're always working in `~/mysite`**.
 If you open a new terminal window, it might spawn in the home folder `~` instead.
 You can always use `pwd` to show where you are.

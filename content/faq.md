@@ -5,7 +5,7 @@ weight = 110
 
 ## Frequently Asked Questions
 
-My defense of some decisions made in writing this tutorial.
+My defense of some decisions made in writing this guide.
 
 ### §Q.1. What if I don't want my GitHub repository to be public?
 
@@ -27,7 +27,7 @@ With Cloudflare Pages, you can also require
 [authorization to see certain pages](https://developers.cloudflare.com/workers/configuration/cloudflare-access/),
 or [basic HTTP authentication](https://developers.cloudflare.com/workers/examples/basic-auth/).
 
-### §Q.2. What motivated this tutorial?
+### §Q.2. What motivated this guide?
 
 I had the idea in [post #364 on my microblog](https://wall.evanchen.cc/364/),
 and tried this tutorial a couple times IRL.
@@ -75,7 +75,7 @@ and **math students learn bottom-up, not top-down**.
 That is: _start_ from atomic principles,
 _then_ learn how to compose them or add abstraction layers.
 
-For example, in this tutorial, I make the student edit files in Vim,
+For example, in this guide, I make the student edit files in Vim,
 then do Git operations like add and commit in the command line.
 That's because I want the student to understand that any text file
 can be edited by any editor, and also Git isn't tied to any particular editor.
