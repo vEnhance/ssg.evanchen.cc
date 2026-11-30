@@ -49,10 +49,12 @@ Recommendation: **find a friend who can spare a few hours to sit by you
 and walk you through this guide**.
 It'll be helpful to have someone who can answer your questions right away
 and fight inevitable error messages.
-I've done this a few times,
+I've done this a few times in real life,
 and it seems to take on the ballpark of a couple hours.
 
-If you don't have hacker friends, you could probably also use an LLM.
+If you don't have hacker friends, you could probably also use an LLM
+to ask questions or debug issues.
+(I don't recommend having it write code for you when you're still learning.)
 Almost everything that's in this guide is considered really basic
 and a frontier LLM should have pretty much no difficulty with it.
 
